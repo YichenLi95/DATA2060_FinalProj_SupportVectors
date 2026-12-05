@@ -1,0 +1,17 @@
+# Jupyter and Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local Python environments
+.venv/
+venv/
+.env
+.env.local
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
