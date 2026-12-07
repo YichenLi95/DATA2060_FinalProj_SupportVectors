@@ -39,7 +39,11 @@ floating-point results can depend on the platform and numerical libraries.
 
 ## Authors and contact
 
-Noah Kim, Yichen Li, and Morgan Lui — Team Support Vectors, Brown University.
+Team Support Vectors, Brown University
+
+- Noah Kim · [noah_h_kim@brown.edu](mailto:noah_h_kim@brown.edu)
+- Yichen Li · [yichen_li3@brown.edu](mailto:yichen_li3@brown.edu)
+- Morgan Lui · [morgan_lui@brown.edu](mailto:morgan_lui@brown.edu)
 
 ## License
 
