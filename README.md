@@ -8,7 +8,9 @@ We built a fully connected neural network in NumPy to predict the compressive st
 
 The UCI Concrete Compressive Strength dataset contains seven ingredient amounts and the age of each sample. After removing duplicate rows, we kept all observations from the same recipe together when splitting the data. We trained on 800 rows and tested on 205. We fitted the input and target scalers on the training set. [Dataset and attribution](data/README-concrete.md)
 
-We compared our network with scikit-learn’s `MLPRegressor` using the same starting weights, biases, and batch order. With two sigmoid hidden layers (16 and 8 units), both models had a test RMSE of **7.1710 MPa**. In a separate ReLU run, all **205 test predictions matched exactly** before rounding. [Prediction comparison figure](figure/concrete_strength_comparison.png)
+Our NumPy network trains first. Both models use seed 42 to draw uniform weights and biases and shuffle batches independently. Each stops after 11 consecutive epochs without a training loss improvement of at least 0.0001, or at 1,000 epochs. We compare the stopping epoch, the full half-MSE loss curve, and all 205 test predictions with scikit-learn’s `MLPRegressor`.
+
+Both implementations stopped at epoch 903 for sigmoid and epoch 249 for tanh and ReLU. Their loss curves agreed within 1e-12 at every epoch. The sigmoid test RMSE was **7.1710 MPa** for both models. All 205 predictions matched exactly for tanh and ReLU before rounding. [Prediction comparison figure](figure/concrete_strength_comparison.png)
 
 ## Run locally
 
